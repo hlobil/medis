@@ -87,7 +87,7 @@
     "json-editor": "0.7.28",
     "jsonlint": "1.6.2",
     "lint": "1.1.2",
-    "minimatch": "3.0.4",
+    "minimatch": "3.1.4",
     "msgpack5": "3.4.1",
     "node-sass": "4.5.3",
     "prop-types": "15.5.10",
