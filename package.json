@@ -83,7 +83,7 @@
     "extract-text-webpack-plugin": "2.1.0",
     "github": "9.2.0",
     "human-format": "0.8.0",
-    "immutable": "3.8.1",
+    "immutable": "3.8.3",
     "json-editor": "0.7.28",
     "jsonlint": "1.6.2",
     "lint": "1.1.2",
